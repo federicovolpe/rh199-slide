@@ -130,7 +130,7 @@ h1{margin:2px 0 6px}
     <button class="btn" id="auto" type="button" aria-pressed="true">Pausa</button>
   </div>
   <nav class="scenes" id="scenes" aria-label="Scene"></nav>
-  <footer>RH199 · cap. 12 · 12.1 (appunti RH199 Lezione 3, manuale RH199 RHEL 10). Scenario inventato: un server che ruota i log con logrotate e raccoglie statistiche con sysstat; orari e nomi sono d'esempio. Nota sugli appunti: «dalla versione RHEL 10 cron si prende una pausa» è una semplificazione: cronie resta disponibile e molti job di sistema usano già i timer; l'esempio sysstat-collect.timer ha [Install] WantedBy=sysstat.service, mentre un timer di solito è agganciato a timers.target; il comando systemctl enable --now su una unit già abilitata non ha effetti aggiuntivi: serve il daemon-reload prima di riabilitare.
+  <footer>RH199 · cap. 12 · 12.1. Scenario inventato: un server che ruota i log con logrotate e raccoglie statistiche con sysstat; orari e nomi sono d'esempio.
     <span class="hint"> · <kbd>←</kbd> <kbd>→</kbd> per i passi</span></footer>
 </main>
 
